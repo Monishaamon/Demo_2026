@@ -15,6 +15,7 @@ Examples:
 |Laya | Tamil| M6, Intown Apartment|
 |Monisha|English|No.10, Dubai main road, Dubai|
 | AK | Spanish | Pura Vida, Costa Rica|
+| Suriya | Hindi | Taj hotel, Mumbai|
 
 @DeletePlace
 Scenario: Verify if Delete Place functionality is working
