@@ -66,7 +66,7 @@ public class stepDefinition extends Utils {
 	@Given("Delete Place Payload")
 	public void delete_place_payload() throws IOException {
 		req = given().spec(requestSpecification()).body(data.deletePlacePayload(placeId));
-		System.out.println("Code Push");
+		System.out.println("Code Push is wrong");
 	}
 
 }
