@@ -12,9 +12,9 @@ And place_ID created maps to "<name>" using "getPlaceAPI"
 Examples:
 
 |name |language |address |
-#|Laya | Tamil| M6, Intown Apartment|
+|Laya | Tamil| M6, Intown Apartment|
 |Monisha|English|No.10, Dubai main road, Dubai|
-#| AK | Spanish | Pura Vida, Costa Rica|
+| AK | Spanish | Pura Vida, Costa Rica|
 
 @DeletePlace
 Scenario: Verify if Delete Place functionality is working
